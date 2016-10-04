@@ -1,5 +1,5 @@
 # What is Metro Tenerife Pebble App?
-This is an app to find the next tram in Tenerife, you can search it filtering from stations and lines.
+This app for Pebble smartwatch, allows to find the next tram in Tenerife, you can search it filtering from stations and lines.
 
 ## Requirements
 * Pebble watch: from **Pebble** to **Pebble Time Round**
