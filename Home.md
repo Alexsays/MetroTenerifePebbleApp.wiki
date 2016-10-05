@@ -10,6 +10,6 @@ You can find the **English** help [here](https://github.com/Alexsays/MetroTeneri
 
 ¡Bienvenid@ a la wiki de Metro Tenerife Pebble App!
 
-- **[Página web](https://apps.getpebble.com/en_US/application/57f447413c754a887a0000e1)**
+- **[Página web](https://apps.getpebble.com/es_ES/application/57f447413c754a887a0000e1)**
 
 Puedes encontrar la ayuda en **Español** [aquí](https://github.com/Alexsays/MetroTenerifePebbleApp/wiki/Ayuda-en-espa%C3%B1ol)
